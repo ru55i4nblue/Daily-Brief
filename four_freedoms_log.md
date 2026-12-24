@@ -128,3 +128,4 @@
 - 2026-12-22: Can Louis Vuitton's Hong Kong megastore save China's luxury market? (email date: 2026-12-15)
 - 2026-12-23: Abu Dhabi finally gets its Guggenheim (email date: 2026-12-15)
 - 2026-12-24: The Great Chipotle Teflon Terror (email date: 2026-12-15)
+- 2026-12-25: What sold at Art Basel Miami? (email date: 2026-12-15)
